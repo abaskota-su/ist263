@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ally</title>
+</head>
+<style>
+    .skip {
+        background-color:orange;
+        padding: 8px;
+        border: 2px solid #0000;
+        position:absolute;/*position relative to top left of viewport */
+        left:-999px; /*pushed content off screen */
+        top:10px 
+    }
+    .skip:focus {
+        left: 10px;
+    }
+    h1 {
+    font-family: "Bitcount Single", system-ui;
+    font-optical-sizing: auto;
+    font-weight: <200>;
+    font-style: normal;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;}
+    
+</style>
+<body>
+    <h1>Accessibility</h1>
+    <a href="#skip" class="skip">Skip to Content</a>
+    <nav>
+        <a href = "http:www.amazon.com"tabindex="3"> Amazon</a><br>
+        <a href = "http:www.google.com"tabindex="2"> Google</a><br>
+        <a href = "http:www.ebay.com" tabindex="1"> Ebay</a><br>
+    </nav>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates eveniet accusamus quos quae porro officia dolorem ut odio odit tempore, dolor quasi animi qui eum adipisci dolore hic inventore ullam!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates eveniet accusamus quos quae porro officia dolorem ut odio odit tempore, dolor quasi animi qui eum adipisci dolore hic inventore ullam!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates eveniet accusamus quos quae porro officia dolorem ut odio odit tempore, dolor quasi animi qui eum adipisci dolore hic inventore ullam!</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptates eveniet accusamus quos quae porro officia dolorem ut odio odit tempore, dolor quasi animi qui eum adipisci dolore hic inventore ullam!</p>
+    <p id="skip">This is the main content of the site.</p>
+</body>
+</html>
